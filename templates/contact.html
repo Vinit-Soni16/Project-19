@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - DarkAegis</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <script src="/static/script.js"></script>
+</head>
+<body>
+    <header>
+        <h1>DarkAegis Cybersecurity Solutions</h1>
+        <nav>
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="/about">About</a></li>
+                <li><a href="/contact" class="active">Contact</a></li>
+                <li><a href="/login">Admin</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="contact-section">
+            <h2>Contact Form</h2>
+            <button id="toggleForm">Show / Hide Form</button>
+
+            <form id="contact-form">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+
+                <button type="submit">Submit</button>
+            </form>
+
+            <!-- Success/Error Message Box -->
+            <p id="form-message" class="form-message"></p>
+        </section>
+
+        <section class="contact-section">
+            <h2>Our Contact Info</h2>
+            <p>Email: support@darkaegis.com</p>
+            <p>Phone: +91 98765 43210</p>
+            <p>Address: Cyber Tower, Jaipur, India</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 DarkAegis Cybersecurity Solutions. All rights reserved.</p>
+    </footer>
+</body>
+</html>

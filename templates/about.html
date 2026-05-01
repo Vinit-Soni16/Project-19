@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+
+{% block title %}About{% endblock %}
+
+{% block content %}
+<section>
+<h2>Who We Are</h2>
+<img src="{{ url_for('static', filename='linux-server.png') }}" alt="Linux Server">
+<p>We are a leading provider of cybersecurity and Linux-based solutions, ensuring digital safety for businesses and individuals.</p>
+</section>
+<section>
+<h2>Our Services</h2>
+<ul>
+<li>Network Security & Threat Analysis</li>
+<li>Penetration Testing & Ethical Hacking</li>
+<li>Cloud Security & Data Protection</li>
+<li>Linux Server Hardening & Management</li>
+<li>Cybersecurity Training & Consulting</li>
+</ul>
+</section>
+{% endblock %}

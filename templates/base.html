@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{% block title %}DarkAegis{% endblock %}</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+{% block head_scripts %}{% endblock %}
+</head>
+<body>
+<header>
+<h1>DarkAegis Cybersecurity Solutions</h1>
+</header>
+<nav>
+<ul>
+<li><a href="{{ url_for('home') }}" class="{% if request.path == url_for('home') %}active{% endif %}">Home</a></li>
+<li><a href="{{ url_for('about') }}" class="{% if request.path == url_for('about') %}active{% endif %}">About</a></li>
+<li><a href="{{ url_for('contact') }}" class="{% if request.path == url_for('contact') %}active{% endif %}">Contact</a></li>
+<li><a href="{{ url_for('login') }}" class="{% if request.path == url_for('login') %}active{% endif %}">Admin</a></li>
+</ul>
+</nav>
+
+<main>
+    {% block content %}{% endblock %}
+</main>
+
+<footer>
+    <p>&copy; 2025 DarkAegis Cybersecurity Solutions. All rights reserved.</p>
+</footer>
+
+{% block body_scripts %}{% endblock %}
+
+</body>
+</html>

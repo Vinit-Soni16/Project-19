@@ -1,0 +1,168 @@
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #000428, #004e92);
+    color: white;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+header {
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-size: 1.8rem;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.9);
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 1.1rem;
+    padding: 4px 20px;
+    border-radius: 6px;
+    transition: all 0.3s ease-in-out;
+}
+
+nav ul li a:hover, nav ul li a.active {
+    background-color: rgba(255, 255, 255, 0.2);
+    border-bottom: 3px solid #00c6ff;
+}
+
+main {
+    padding: 3rem;
+    max-width: 1000px;
+    margin: auto;
+    text-align: center;
+}
+
+section {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 40px;
+    box-shadow: 0px 0px 15px rgba(255, 255, 255, 0.3);
+}
+
+section img {
+    width: 150px;
+    height: auto;
+    display: block;
+    margin: 0 auto 15px auto;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+form {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Contact Page Specific Styles */
+.contact-section {
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+/* Ensure consistent form element sizes on contact page */
+.contact-section input,
+.contact-section textarea,
+.contact-section button {
+    width: 100%;
+    box-sizing: border-box; /* Ensures padding and border are included in the element's total width and height */
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+.contact-section button {
+    background-color: #00c6ff;
+    color: #fff;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.contact-section button:hover {
+    background-color: #008eb3;
+}
+
+.form-message {
+    text-align: center;
+    font-weight: bold;
+    margin-top: 10px;
+}
+/* End of Contact Page Specific Styles */
+
+/* Common styles for login and messages page */
+.login-box, .messages-container {
+    max-width: 400px;
+    margin: 80px auto;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.6);
+    border-radius: 10px;
+    text-align: center;
+}
+
+.error {
+    color: red;
+    font-weight: bold;
+}
+
+.logout-link {
+    float: right;
+    margin-right: 20px;
+    color: #00c6ff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Styles for the messages table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px auto;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    overflow: hidden;
+}
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+th {
+    background: rgba(0, 0, 0, 0.6);
+}
+tr:hover {
+    background: rgba(255, 255, 255, 0.05);
+}
